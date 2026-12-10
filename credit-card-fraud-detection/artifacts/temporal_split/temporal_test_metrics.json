@@ -1,0 +1,12 @@
+{
+    "experiment": "Temporal Split",
+    "model": "Random Forest",
+    "threshold": 0.32,
+    "precision": 0.9069767441860465,
+    "recall": 0.75,
+    "f1_score": 0.8210526315789474,
+    "roc_auc": 0.9281582257290998,
+    "pr_auc": 0.7692045660358663,
+    "test_samples": 42557,
+    "fraud_cases": 52
+}

@@ -1,0 +1,5 @@
+original_index,actual_class,predicted_class,fraud_probability,Time,Amount,prediction_outcome
+273441,0,1,0.6846017092002138,165588.0,47.8,False Positive
+276694,0,1,0.3695992572499362,167249.0,9.99,False Positive
+276728,0,1,0.3895207631368145,167266.0,4.49,False Positive
+276833,0,1,0.3695794965501094,167322.0,73.58,False Positive

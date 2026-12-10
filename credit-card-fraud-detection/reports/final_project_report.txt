@@ -1,0 +1,54 @@
+CREDIT CARD FRAUD DETECTION
+FINAL PROJECT REPORT
+=============================================
+
+PROJECT OVERVIEW
+---------------------------------------------
+Binary classification project for detecting
+fraudulent credit card transactions.
+
+PRIMARY MODEL
+---------------------------------------------
+Random Forest Classifier
+
+RANDOM SPLIT RESULTS
+---------------------------------------------
+Threshold: 0.16
+Precision: 0.8358
+Recall: 0.7887
+F1-Score: 0.8116
+ROC-AUC: 0.9684
+PR-AUC: 0.8098
+
+TEMPORAL SPLIT RESULTS
+---------------------------------------------
+Threshold: 0.32
+Precision: 0.9070
+Recall: 0.7500
+F1-Score: 0.8211
+ROC-AUC: 0.9282
+PR-AUC: 0.7692
+
+FINAL EVALUATION NOTES
+---------------------------------------------
+- Random and temporal experiments were evaluated
+  separately.
+- Each experiment used a threshold selected using
+  its own validation set.
+- The temporal experiment provides a chronological
+  evaluation on later transactions.
+- Test sets were not used for model tuning.
+- Feature importance was analyzed using the
+  temporal Random Forest model.
+
+IMPORTANT LIMITATIONS
+---------------------------------------------
+- The dataset contains anonymized input features.
+- Feature importance does not establish causality.
+- Historical performance does not guarantee
+  future fraud detection performance.
+- Further monitoring and validation are required
+  before real-world deployment.
+
+=============================================
+END OF REPORT

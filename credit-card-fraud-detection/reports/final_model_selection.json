@@ -1,0 +1,24 @@
+{
+    "project": "Credit Card Fraud Detection",
+    "primary_model": "Random Forest",
+    "experiments": {
+        "random_split": {
+            "threshold": 0.16000000000000003,
+            "precision": 0.835820895522388,
+            "recall": 0.7887323943661971,
+            "f1_score": 0.8115942028985508,
+            "roc_auc": 0.968411296246695,
+            "pr_auc": 0.809765850712251
+        },
+        "temporal_split": {
+            "threshold": 0.32,
+            "precision": 0.9069767441860465,
+            "recall": 0.75,
+            "f1_score": 0.8210526315789474,
+            "roc_auc": 0.9281582257290998,
+            "pr_auc": 0.7692045660358663
+        }
+    },
+    "evaluation_strategy": "Temporal evaluation is emphasized because it simulates prediction on transactions occurring after the training period.",
+    "model_selection_note": "Random Forest was selected as the primary model family. The temporal experiment is retained as the more realistic chronological evaluation. No test-set results were used for model tuning or threshold selection."
+}
